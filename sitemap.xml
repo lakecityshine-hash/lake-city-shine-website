@@ -1,37 +1,37 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lakecityshine.com/</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
-      <image:loc>https://lakecityshine.com/residential-living-room.webp</image:loc>
+      <image:loc>https://lakecityshine.com/mobile-residential-living-room.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/commercial-storefront-oct2026.webp</image:loc>
+      <image:loc>https://lakecityshine.com/mobile-commercial-storefront-oct2026.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/2bd785e1586865a4.webp</image:loc>
+      <image:loc>https://lakecityshine.com/mobile-2bd785e1586865a4.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/50385c6b456c7e05.webp</image:loc>
+      <image:loc>https://lakecityshine.com/mobile-50385c6b456c7e05.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/db029597eded05fa.webp</image:loc>
+      <image:loc>https://lakecityshine.com/mobile-db029597eded05fa.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/df4382c822a715f5.webp</image:loc>
+      <image:loc>https://lakecityshine.com/mobile-df4382c822a715f5.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/08dacd5201e1780f.webp</image:loc>
+      <image:loc>https://lakecityshine.com/mobile-08dacd5201e1780f.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/ffc11981b48d26b4.webp</image:loc>
+      <image:loc>https://lakecityshine.com/mobile-ffc11981b48d26b4.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/df9975a827976652.webp</image:loc>
+      <image:loc>https://lakecityshine.com/mobile-df9975a827976652.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/c73ed6e2bacce1c2.webp</image:loc>
+      <image:loc>https://lakecityshine.com/mobile-c73ed6e2bacce1c2.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://lakecityshine.com/stock-vacant-living.webp</image:loc>
@@ -45,7 +45,7 @@
   </url>
   <url>
     <loc>https://lakecityshine.com/about</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
       <image:loc>https://lakecityshine.com/stock-living-room.webp</image:loc>
     </image:image>
@@ -61,7 +61,7 @@
   </url>
   <url>
     <loc>https://lakecityshine.com/commercial</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
       <image:loc>https://lakecityshine.com/54b3a29ab6e70ffc.webp</image:loc>
     </image:image>
@@ -86,14 +86,26 @@
   </url>
   <url>
     <loc>https://lakecityshine.com/contact</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
-      <image:loc>https://lakecityshine.com/stock-office.webp</image:loc>
+      <image:loc>https://lakecityshine.com/quote-assets/quote-image-4.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://lakecityshine.com/quote-assets/quote-image-1.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://lakecityshine.com/quote-assets/quote-image-2.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://lakecityshine.com/quote-assets/quote-image-3.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://lakecityshine.com/quote-assets/quote-image-5.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://lakecityshine.com/deep-cleaning</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
       <image:loc>https://lakecityshine.com/d9a5cd96286e3238.webp</image:loc>
     </image:image>
@@ -124,7 +136,7 @@
   </url>
   <url>
     <loc>https://lakecityshine.com/exterior</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
       <image:loc>https://lakecityshine.com/stock-courtyard.webp</image:loc>
     </image:image>
@@ -149,14 +161,14 @@
   </url>
   <url>
     <loc>https://lakecityshine.com/faq</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
       <image:loc>https://lakecityshine.com/stock-living-room.webp</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://lakecityshine.com/move-in-out</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
       <image:loc>https://lakecityshine.com/e54c1a96a1733c1d.webp</image:loc>
     </image:image>
@@ -184,75 +196,72 @@
   </url>
   <url>
     <loc>https://lakecityshine.com/post-construction</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-a2fb58569f9d8a43.png</image:loc>
+      <image:loc>https://lakecityshine.com/project-8b15b52cd5afe682.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-8b15b52cd5afe682.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-12f97d9e5ed8fbb2.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-12f97d9e5ed8fbb2.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-2e07732b47cad511.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-2e07732b47cad511.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-cf5be329cbbfc8e6.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-cf5be329cbbfc8e6.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-7af29ddec55e0b78.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-7af29ddec55e0b78.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-b195d13382126dec.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-b195d13382126dec.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-6af56e95f5287582.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-6af56e95f5287582.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-e50098c9577b15ca.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-e50098c9577b15ca.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-6c5e76c53b952b90.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-6c5e76c53b952b90.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-9828ce0202f94ead.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-9828ce0202f94ead.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-e277cc3e0c2e117b.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-e277cc3e0c2e117b.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-c6fcbf8a0d8d8ac4.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-c6fcbf8a0d8d8ac4.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-cf2ffb4d598e7599.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-cf2ffb4d598e7599.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-a63e02e109428354.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-a63e02e109428354.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-50d94fb9c9cc5e56.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-50d94fb9c9cc5e56.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-7db464a7042ce543.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-7db464a7042ce543.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-da71ec698ef07f94.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-da71ec698ef07f94.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-c8121fdd3b124763.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-c8121fdd3b124763.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-3bb5c8125735f2f5.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-3bb5c8125735f2f5.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-687aaee937f808ac.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-687aaee937f808ac.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-0d54a4f1d656cfd3.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-0d54a4f1d656cfd3.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://lakecityshine.com/post-construction-assets/project-e46ebead81ab7134.jpg</image:loc>
+      <image:loc>https://lakecityshine.com/project-e46ebead81ab7134.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://lakecityshine.com/stock-office.webp</image:loc>
@@ -263,9 +272,9 @@
   </url>
   <url>
     <loc>https://lakecityshine.com/pressure-washing</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
-      <image:loc>https://lakecityshine.com/stock-pressure.webp</image:loc>
+      <image:loc>https://lakecityshine.com/pressure-washing-clean-home.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://lakecityshine.com/stock-patio.webp</image:loc>
@@ -277,7 +286,7 @@
       <image:loc>https://lakecityshine.com/stock-outdoor-seating.webp</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/08dacd5201e1780f.webp</image:loc>
+      <image:loc>https://lakecityshine.com/pressure-washing-hero.webp</image:loc>
     </image:image>
     <image:image>
       <image:loc>https://lakecityshine.com/stock-empty-room.webp</image:loc>
@@ -288,7 +297,7 @@
   </url>
   <url>
     <loc>https://lakecityshine.com/residential</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
       <image:loc>https://lakecityshine.com/df4382c822a715f5.webp</image:loc>
     </image:image>
@@ -334,7 +343,7 @@
   </url>
   <url>
     <loc>https://lakecityshine.com/turnovers</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
       <image:loc>https://lakecityshine.com/4c7fbca2f1d16dd1.webp</image:loc>
     </image:image>
@@ -362,7 +371,7 @@
   </url>
   <url>
     <loc>https://lakecityshine.com/window-cleaning</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
       <image:loc>https://lakecityshine.com/stock-garden-doors.webp</image:loc>
     </image:image>
@@ -387,13 +396,26 @@
   </url>
   <url>
     <loc>https://lakecityshine.com/carpet-cleaning</loc>
-    <lastmod>2026-11-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <image:image>
       <image:loc>https://lakecityshine.com/statefarm-office.jpg</image:loc>
     </image:image>
     <image:image>
-      <image:loc>https://lakecityshine.com/22dd327620ddeda2.png</image:loc>
+      <image:loc>https://lakecityshine.com/stock-empty-room.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://lakecityshine.com/stock-open-plan.webp</image:loc>
     </image:image>
   </url>
-  <url><loc>https://lakecityshine.com/gift-cards.html</loc></url>
+  <url>
+    <loc>https://lakecityshine.com/gift-cards</loc>
+    <lastmod>2026-12-31</lastmod>
+    <image:image>
+      <image:loc>https://lakecityshine.com/stock-living-room.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lakecityshine.com/blog</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
 </urlset>

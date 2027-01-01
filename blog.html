@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cleaning Tips & Property Care Blog | Lake City Shine | Warsaw, IN</title>
 <meta name="description" content="Cleaning tips, carpet care, apartment turnover advice, and commercial property maintenance insights from Lake City Shine Cleaning Solutions LLC in Warsaw, Indiana.">
-<link rel="canonical" href="https://lakecityshine.com/blog.html">
+<link rel="canonical" href="https://lakecityshine.com/blog">
 <link rel="stylesheet" href="modern.css">
 <style>
 body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#173c50;background:#f5f7f9}
@@ -28,13 +28,36 @@ body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#173c50;background:#f
 .blog-footer a{color:#d7e7ed}
 @media(max-width:700px){.blog-nav{align-items:flex-start}.blog-links{gap:12px}.blog-hero{padding:40px 5%}.blog-main{padding:35px 5% 60px}}
 </style>
+<script id="lcs-analytics">
+(function(){
+  if(!/^https?:$/.test(location.protocol)||!['lakecityshine.com','www.lakecityshine.com'].includes(location.hostname))return;
+  if(window.lcsAnalyticsLoaded)return;window.lcsAnalyticsLoaded=true;
+  window.dataLayer=window.dataLayer||[];
+  window.gtag=window.gtag||function(){window.dataLayer.push(arguments)};
+  gtag('js',new Date());
+  gtag('config','G-4B62T41B7M',{page_location:location.origin+location.pathname});
+  var tag=document.createElement('script');tag.async=true;tag.src='https://www.googletagmanager.com/gtag/js?id=G-4B62T41B7M';document.head.appendChild(tag);
+  document.addEventListener('click',function(event){
+    var a=event.target.closest('a');if(!a)return;
+    var href=a.getAttribute('href')||'';
+    var channel=href.startsWith('tel:')?'phone':href.startsWith('sms:')?'text':href.startsWith('mailto:')?'email':null;
+    if(channel){gtag('event','contact_click',{contact_method:channel});return;}
+    try{
+      var target=new URL(href,location.href);
+      var path=target.pathname.replace(/\.html$/,'').replace(/\/$/,'');
+      if((target.origin===location.origin&&path==='/contact')||href==='#contact-form')gtag('event','quote_click');
+      else if(target.hostname==='app.squareup.com'&&/^\/gift\//.test(target.pathname))gtag('event','gift_card_click');
+    }catch(e){}
+  });
+})();
+</script>
 </head>
 <body>
 <div class="blog-top">Lake City Shine Cleaning Solutions LLC · Warsaw, Indiana · <a href="tel:+15743778097" style="color:white">Call (574) 377-8097</a></div>
 <header class="blog-nav">
 <a href="/" aria-label="Lake City Shine homepage"><img src="lake-city-shine-logo-600.webp" alt="Lake City Shine Cleaning Solutions LLC" width="160" height="80" decoding="async"></a>
 <nav class="blog-links" aria-label="Blog navigation">
-<a href="/">Home</a><a href="/commercial">Commercial</a><a href="/residential">Residential</a><a href="/carpet-cleaning">Carpet Cleaning</a><a href="/post-construction">Post-Construction</a><a href="/blog.html" aria-current="page">Blog</a><a class="action" href="/contact">Get a Free Quote</a>
+<a href="/">Home</a><a href="/commercial">Commercial</a><a href="/residential">Residential</a><a href="/carpet-cleaning">Carpet Cleaning</a><a href="/post-construction">Post-Construction</a><a href="/blog" aria-current="page">Blog</a><a class="action" href="/contact">Get a Free Quote</a>
 </nav></header>
 <main>
 <section class="blog-hero"><div class="blog-wrap"><small>LAKE CITY SHINE · CLEANING RESOURCES</small><h1>Cleaning Tips &amp; Property Care</h1><p>Practical cleaning insights for homeowners, property managers, and businesses in Warsaw and Northern Indiana.</p></div></section>
